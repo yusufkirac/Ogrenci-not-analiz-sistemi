@@ -1,0 +1,3 @@
+C:/Users/YUSUF/OneDrive/Masaüstü/BMT103-Proje-main/Not_Yigilma_Bulma/cmake-build-debug/CMakeFiles/Not_Yigilma_Bulma.dir
+C:/Users/YUSUF/OneDrive/Masaüstü/BMT103-Proje-main/Not_Yigilma_Bulma/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/YUSUF/OneDrive/Masaüstü/BMT103-Proje-main/Not_Yigilma_Bulma/cmake-build-debug/CMakeFiles/rebuild_cache.dir
